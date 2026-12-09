@@ -1,4 +1,8 @@
 # Lucro Real — Calculadora de Precificação e Saúde da Margem
+> **Demonstração ao vivo:** [https://jacielefreitas63-tech.github.io/calculadora-precificacao-lucro/](https://jacielefreitas63-tech.github.io/calculadora-precificacao-lucro/)
+>
+> ![Print do projeto](screenshot.svg)
+
 
 > Aplicação web desenvolvida em **TypeScript**, **HTML5** e **CSS3** para ajudar lojistas e empreendedores a definirem o preço ideal de venda, visualizarem o impacto real das taxas de plataforma e acompanharem o lucro líquido por unidade e por lote.
 
@@ -47,3 +51,7 @@ calculadora-precificacao-lucro/
 ├── tsconfig.json   # Configurações de compilação estrita do TypeScript para ./dist
 ├── README.md       # Documentação técnica e funcional do projeto
 └── dist/           # Saída gerada pelo compilador TypeScript (ex.: script.js)
+
+---
+
+Projeto de portfólio de Jacyelle Freitas — [github.com/jacielefreitas63-tech](https://github.com/jacielefreitas63-tech)
